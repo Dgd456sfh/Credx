@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>CredX Match Dashboard</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="dashboard">
+
+
+<div class="topbar">
+
+
+<div>
+
+<h1>
+CREDX MATCH
+</h1>
+
+<p id="welcome">
+Your recommended opportunities
+</p>
+
+</div>
+
+
+
+<button id="logoutBtn">
+LOGOUT
+</button>
+
+
+</div>
+
+
+
+
+
+<div class="welcome-card">
+
+<h2>
+Profile Based Recommendations
+</h2>
+
+
+<p>
+Your matches are generated using your skills, GPA and preferred role.
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="filters">
+
+
+<button onclick="filterJobs('all')">
+ALL
+</button>
+
+
+<button onclick="filterJobs('Remote')">
+REMOTE
+</button>
+
+
+<button onclick="filterJobs('Hybrid')">
+HYBRID
+</button>
+
+
+<button onclick="sortHigh()">
+TOP MATCH
+</button>
+
+
+</div>
+
+
+
+
+<div id="jobsContainer">
+
+
+Loading matches...
+
+
+</div>
+
+
+
+</div>
+
+
+
+<script src="js/dashboard.js"></script>
+
+
+</body>
+
+</html>

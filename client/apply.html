@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Application Submitted</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="hud-box">
+
+
+<h1>
+APPLICATION SENT
+</h1>
+
+
+<p id="roleText">
+
+</p>
+
+
+
+<p>
+Your application has been submitted successfully.
+</p>
+
+
+
+<button onclick="goBack()">
+
+BACK TO DASHBOARD
+
+</button>
+
+
+
+</div>
+
+
+
+<script>
+
+
+let role =
+localStorage.getItem("appliedRole");
+
+
+document.getElementById("roleText")
+.innerHTML =
+"Applied for: "+role;
+
+
+
+function goBack(){
+
+
+window.location.href=
+"dashboard.html";
+
+
+}
+
+
+</script>
+
+
+</body>
+
+</html>
